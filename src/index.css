@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F7F3EC;
+  --color-offwhite: #FAF7F2;
+  --color-stone: #EFE9DF;
+  --color-ink: #141311;
+  --color-muted: #6B655C;
+  --color-olive: #3B4737;
+  --color-sand: #C6B9A3;
+  --color-burgundy: #5A2229;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-num: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #F7F3EC;
+    color: #141311;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #F7F3EC;
+    color: #141311;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #141311;
+    outline-offset: 3px;
+  }
+}
+
+.hairline-b {
+  border-bottom: 1px solid rgba(20, 19, 17, 0.12);
+}
+
+.hairline-t {
+  border-top: 1px solid rgba(20, 19, 17, 0.12);
+}
+
+.hairline-all {
+  border: 1px solid rgba(20, 19, 17, 0.12);
+}
+
+.font-num {
+  font-family: var(--font-num);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F3EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C6B9A3;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6B655C;
+}
