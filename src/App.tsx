@@ -12,7 +12,7 @@ import { WishlistDrawer } from './components/overlays/WishlistDrawer';
 import { AccountDrawer } from './components/overlays/AccountDrawer';
 import { QuickViewModal } from './components/overlays/QuickViewModal';
 import { ConciergeDock } from './components/overlays/ConciergeDock';
-import { ScrollCharacterOverlay } from './components/three/ScrollCharacterOverlay';
+import { ScrollCharacterGuide } from './components/character/ScrollCharacterGuide';
 import { ToastNotice } from './components/ui/ToastNotice';
 import { HomePage } from './pages/HomePage';
 import { CatalogPage } from './pages/CatalogPage';
@@ -82,7 +82,7 @@ export const App: React.FC = () => {
           <WishlistDrawer />
           <AccountDrawer />
           <QuickViewModal />
-          <ScrollCharacterOverlay />
+          <ScrollCharacterGuide />
           <ConciergeDock />
           <ToastNotice />
         </BrowserRouter>
